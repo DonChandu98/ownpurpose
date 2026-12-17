@@ -23,10 +23,10 @@ export default function HomePage() {
       </div>
 
       <h1 className="text-5xl md:text-6xl font-extrabold text-white mb-4 tracking-widest drop-shadow-lg" style={{ fontFamily: "'Dancing Script', cursive" }}>
-        For my pasandida aurat
+        for my baawli
       </h1>
       <p className="text-pink-300 text-lg md:text-xl mb-12 max-w-md text-center">
-        A little surprise crafted with love, just for you.
+        okay, i made you a little surprise. you're welcome.
       </p>
 
       <Link

@@ -1,7 +1,7 @@
 import { useState, useCallback, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
 import tryImg from '../assets/tryImg.jpg';
-import tryImg1 from '../assets/tryImg1.jpeg';
+import ourMoment from '../assets/our-moment.jpeg';
 
 
 
@@ -110,11 +110,12 @@ export default function ValentinePage() {
           </h1>
   
           <p className="text-xl md:text-2xl text-rose-800/90 mb-10 max-w-md leading-relaxed">
-            I just dont know k kya bolna h, pr ma hu sirf tumhara.  
-            Tum jitna bhi ignore kar lo, bhaga lo, suna lo — ma hu. 🌹  
+            I just dont know k kya bolna h, pr ma hu Hera
+            <br />
+            Tera nhi hu pr tere liye hmesha hu.
             <br /><br />
-            Ma pinjray se parinda nikaal laya…  
-            par parinday ke dil se pinjra kaise nikaalu?
+            At the final act of my love, I will always turn for you.
+            Whether you are holding someone’s hand or standing alone, I will turn, and I will wait for you.
           </p>
   
           {/* Buttons */}
@@ -135,30 +136,29 @@ export default function ValentinePage() {
             {/* Image */}
             <div className="relative mb-6">
               <img
-                src={tryImg1}
+                src={ourMoment}
                 alt="Our moment"
-                className="w-full h-80 object-cover rounded-2xl shadow-lg"
+                className="w-full h-auto rounded-2xl shadow-lg"
               />
               <div className="absolute inset-0 rounded-2xl bg-gradient-to-t from-black/30 via-transparent to-transparent" />
             </div>
   
             {/* Text */}
             <h2 className="text-3xl font-bold bg-gradient-to-r from-rose-600 to-pink-600 bg-clip-text text-transparent mb-4">
-              This… is my favorite picture ❤️
+              This is the only picture I have of us.
             </h2>
-  
-            <p className="text-lg text-rose-800/90 leading-relaxed">
-              Do haath… ek ehsaas.  
-              Is tasveer mein sirf hum nahi hain —  
-              ismein woh har wada hai jo bina bole kiya gaya. 🌹  
-              <br /><br />
-              At the end just wanna make u understand saira <br />
-              I get sad when u dont like me the way I do.
-              
+
+            <p className="text-lg text-rose-800/90 leading-relaxed text-center">
+              Hera....
+              <br />
+              Ma pinjray se parinda nikaal laya…  
+              par parinday ke dil se pinjra kaise nikaalta?
+              <br />
+              Meri ek hi Baawli h mane tere baad kisi ko baawli nhi khna
             </p>
   
             <p className="mt-6 text-rose-600 font-semibold">
-              Always you. Always us. ♾️
+              Mujhe kabhi bhulna mat Hera.
             </p>
           </div>
         )}
@@ -193,10 +193,10 @@ export default function ValentinePage() {
           className="w-20 h-20 md:w-24 md:h-24 rounded-full object-cover mx-auto mb-6 ring-4 ring-rose-200/80 shadow-lg"
         />
         <h1 className="text-4xl md:text-6xl font-bold bg-gradient-to-r from-rose-600 via-pink-600 to-red-500 bg-clip-text text-transparent mb-4" style={{ fontFamily: "'Dancing Script', cursive" }}>
-          Will you be my Pasandida Aurat?
+          will u always remember me
         </h1>
         <p className="text-lg md:text-xl text-rose-800/80 mb-12">
-          Suno Pagli Soch k nhi ki,or gr soch k ki hoti to chaht na hoti. 🌸
+          try to say no fiirst
         </p>
 
         <div className="flex flex-wrap gap-4 justify-center items-center min-h-[60px] relative">
